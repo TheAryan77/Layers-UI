@@ -5,7 +5,7 @@ import { AnimationPlaybackControls, motion, useAnimate } from "framer-motion";
 export default function CallToAction() {
   const [isHovered, setIsHovered] = useState(false);
   const [scope, animate] = useAnimate();
-  const animation = useRef<AnimationPlaybackControls>();
+  const animation = useRef<AnimationPlaybackControls | undefined>(undefined);
 
   useEffect(() => {
     animation.current = animate(
